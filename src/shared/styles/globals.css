@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-montserrat: var(--font-montserrat);
+}
+
+body {
+  font-family: var(--font-montserrat), Helvetica, sans-serif;
+
+  @apply bg-gray-950 text-white;
+}
+
+@layer components {
+  .container {
+    @apply !max-w-[1280px] mx-auto px-8;
+  }
+
+  .centralize {
+    @apply flex items-center justify-center;
+  }
+
+  .animate-wave {
+    display: inline-block;
+    transform-origin: bottom right;
+    animation: wave 2s infinite;
+  }
+
+  .line-clamp-2 {
+    @apply overflow-hidden text-ellipsis;
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .line-clamp-3 {
+    @apply overflow-hidden text-ellipsis;
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(14deg);
+  }
+  20% {
+    transform: rotate(-8deg);
+  }
+  30% {
+    transform: rotate(14deg);
+  }
+  40% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  60% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
