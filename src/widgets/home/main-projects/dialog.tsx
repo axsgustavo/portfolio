@@ -23,13 +23,14 @@ export function DialogProjectsHome({ index, trigger }: Props) {
         <Dialog.Content
           className={cx([
             "w-full bg-gray-900 fixed left-1/2 top-1/2 -translate-1/2 z-[100]",
-            "max-w-[500px] py-10 px-12 rounded-2xl",
+            "max-w-[500px] max-h-screen py-10 px-12 rounded-2xl overflow-auto",
+            "max-sm:rounded-none max-sm:px-6",
           ])}
         >
-          <Dialog.Title className="text-xl font-semibold mb-6">
+          <Dialog.Title className="text-xl font-semibold mb-6 max-sm:text-lg">
             {data.name}
           </Dialog.Title>
-          <Dialog.Description className="text-justify">
+          <Dialog.Description className="text-justify max-sm:text-sm">
             {data.content}
           </Dialog.Description>
 
